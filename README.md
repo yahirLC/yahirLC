@@ -20,7 +20,7 @@ Convierto datos en dashboards, reportes y automatizaciones que ahorran horas de 
 
 | Proyecto | Qué es | Tecnología |
 |---|---|---|
-| [**People Analytics en Power BI**](https://github.com/yahirLC/people-analytics-powerbi) | Dashboard de RH: plantilla, rotación, onboarding y desempeño, con hallazgos y recomendaciones | Power BI, DAX, RLS dinámica, SQL |
+| [**People Analytics en Power BI**](https://github.com/yahirLC/people-analytics-powerbi) · [demo](https://yahirlc.github.io/people-analytics-powerbi/) | Dashboard de RH: plantilla, rotación, onboarding y desempeño, con hallazgos y recomendaciones | Power BI, DAX, RLS dinámica, SQL |
 | [**Revisor de CV**](https://github.com/yahirLC/revisor-cv) · [demo](https://yahirlc.github.io/revisor-cv/) | Analiza tu CV con IA: calificación, correcciones, palabras clave ATS y plan de 90 días | JavaScript, Gemini / Groq / OpenRouter / Ollama |
 | [**Profe de Ajedrez**](https://github.com/yahirLC/profe-ajedrez) · [demo](https://yahirlc.github.io/profe-ajedrez/) | Juegas contra Stockfish y un "profe" con IA te explica tus jugadas | JavaScript, Stockfish (WASM), Gemini |
 | [**Accento**](https://github.com/yahirLC/accento-english-tutor) | Tutor de inglés por voz para hispanohablantes (A1–A2) | JavaScript, IA de voz |
