@@ -1,6 +1,7 @@
 # Hola, soy Yahir Lagunes Ceballos 👋
 
 **Ingeniero en Informática · Analista de Datos | Power BI · DAX · SQL · Python · Power Platform | People Analytics**
+
 📍 Veracruz, México · Disponible para trabajar en remoto o en Veracruz/Boca del Río
 
 Convierto datos en dashboards, reportes y automatizaciones que ahorran horas de trabajo y ayudan a tomar decisiones.
@@ -26,10 +27,10 @@ Convierto datos en dashboards, reportes y automatizaciones que ahorran horas de 
 
 ## 🛠️ Herramientas
 
-**Datos y BI:** Power BI (DAX, Power Query, modelado, RLS, Service) · Excel avanzado / VBA · SQL · SSAS · DAX Studio · Databricks (básico)
-**Automatización:** Power Automate · Power Apps · SharePoint · Copilot Studio · Python (openpyxl, Selenium, requests)
-**Desarrollo:** Java (Spring Boot, básico) · JavaScript · HTML/CSS
-**Otros:** SAP (usuario) · Microsoft 365
+- **Datos y BI:** Power BI (DAX, Power Query, modelado, RLS, Service) · Excel avanzado / VBA · SQL · SSAS · DAX Studio · Databricks (básico)
+- **Automatización:** Power Automate · Power Apps · SharePoint · Copilot Studio · Python (openpyxl, Selenium, requests)
+- **Desarrollo:** Java (Spring Boot, básico) · JavaScript · HTML/CSS
+- **Otros:** SAP (usuario) · Microsoft 365
 
 ## 🎓 Formación
 
